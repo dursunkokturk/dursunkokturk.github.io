@@ -17,81 +17,80 @@
 
   <div class="container">
 
-    <div class="mobile-menu">
+    <nav class="mobile-menu" aria-label="Mobile menu">
       <div class="mobile-menu-inner">
-        <header class="mobile-menu-header">
+        <div class="mobile-menu-header">
           <label for="mobile-menu-handler">
-            <img src="./assets/img/close.png">
+            <img src="./assets/img/close.png" alt="Close menu">
             <input id="mobile-menu-handler" type="checkbox">
           </label>
-        </header>
-        <main class="mobile-menu-content">
+        </div>
+        <div class="mobile-menu-content">
           <ul class="menu">
             <li><a href="index-en.html">HOME</a></li>
             <li><a href="./pages-en/projects.html">PORTFOLIO</a></li>
             <li><a href="./pages-en/contact.html">CONTACT ME</a></li>
           </ul>
-        </main>
+        </div>
       </div>
-    </div>
+    </nav>
 
-    <a href="index.html" class="language-buttons">TR &nbsp;- &nbsp;<img src="assets/img/tr-flag.png" class="flag"
-        alt=""></a>
-    <div class="logo-and-nav">
+    <a href="index.html" class="language-buttons" hreflang="tr" lang="tr">TR &nbsp;- &nbsp;<img src="assets/img/tr-flag.png" class="flag" alt=""></a>
+
+    <header class="logo-and-nav">
       <img src="../assets/img/up-down-black.png" class="up-down" alt="">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main menu">
         <ul class="main-menu">
           <li><a href="index-en.html">HOME</a></li>
           <li><a href="./pages-en/projects.html">PORTFOLIO</a></li>
           <li><a href="./pages-en/contact.html">CONTACT ME</a></li>
         </ul>
-        <label for="mobile-menu-handler" class="hamburger-menu-handle"><img src="../assets/img/hamburger-menu.png"
-            alt=""></label>
+        <label for="mobile-menu-handler" class="hamburger-menu-handle"><img src="../assets/img/hamburger-menu.png" alt="Open menu"></label>
       </nav>
-    </div>
+    </header>
 
-    <div class="short-promotional-text-and-about-me-image">
-      <h1>Hello, I'm Dursun Köktürk. <br>I'm an Information Systems Engineer | Software Developer</h1>
-      <h3 class="index-explain">With approximately 20 years of experience as an Information Systems Engineer and Software Development Engineer, I develop user-focused web applications using React and JavaScript.</h1>
+    <main>
+
+      <section class="short-promotional-text-and-about-me-image">
+        <h1>Hello, I'm Dursun Köktürk. <br>I'm an Information Systems Engineer | Software Developer</h1>
+        <h3 class="index-explain">With approximately 20 years of experience as an Information Systems Engineer and Software Development Engineer, I develop user-focused web applications using React and JavaScript.</h3>
         <div class="about-me">
           <img src="assets/img/about-me.png" alt="">
           <a href="./pages-en/about.html">
             <h4>ABOUT ME</h4>
           </a>
         </div>
-    </div>
+      </section>
 
-    <div class="photo-about-and-projects-go-button">
-      <div class="photo-me">
-        <img src="assets/img/dursun-kokturk.jpg" alt="Dursun Köktürk - Yazılım Geliştirici">
-      </div>
-      <div class="about">
-        <div class="line-top">
-
+      <section class="photo-about-and-projects-go-button">
+        <figure class="photo-me">
+          <img src="assets/img/dursun-kokturk.jpg" alt="Dursun Köktürk - Yazılım Geliştirici">
+        </figure>
+        <div class="about">
+          <div class="line-top" aria-hidden="true"></div>
+          <h1>About Me</h1>
+          <h4>I am a Software Development Engineer with a degree in Information Systems Engineering and approximately 20 years of software development experience. By combining my Back-End experience with modern Front-End technologies, I develop user-focused, functional, and maintainable web applications using React and JavaScript. I aim to add value to software projects through technical research, problem-solving, and a continuous learning mindset.</h4>
+          <a href="./pages-en/projects.html">GO TO PROJECTS</a>
+          <div class="line-bottom" aria-hidden="true"></div>
         </div>
-        <h1>About Me</h1>
-        <h4>I am a Software Development Engineer with a degree in Information Systems Engineering and approximately 20 years of software development experience. By combining my Back-End experience with modern Front-End technologies, I develop user-focused, functional, and maintainable web applications using React and JavaScript. I aim to add value to software projects through technical research, problem-solving, and a continuous learning mindset.</h4>
-        <a href="./pages-en/projects.html">GO TO PROJECTS</a>
-        <div class="line-bottom">
+      </section>
 
+      <section class="contact-us-text-and-button">
+        <div class="contact-me">
+          <h1>Would you like to work on a project together?</h1>
+          <a href="./pages-en/contact.html">CONTACT ME</a>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="contact-us-text-and-button">
-      <div class="contact-me">
-        <h1>Would you like to work on a project together?</h1>
-        <a href="./pages-en/contact.html">CONTACT ME</a>
-      </div>
-    </div>
+    </main>
 
-    <div class="footer item-4">
+    <footer class="footer item-4">
       <img src="assets/img/up-down-white.png" class="up-down-white" alt="">
-      <div class="menus">
+      <nav class="menus" aria-label="Footer menu">
         <a href="index-en.html">HOME</a>
         <a href="./pages-en/projects.html">PORTFOLIO</a>
         <a href="./pages-en/contact.html">CONTACT ME</a>
-      </div>
+      </nav>
       <div class="social">
         <a href="https://github.com/dursunkokturk" target="_blank">
           <img src="assets/img/logo-github.png" alt="github">
@@ -100,7 +99,7 @@
           <img src="assets/img/logo-linkedin.png" alt="linkedin">
         </a>
       </div>
-    </div>
+    </footer>
 
   </div>
 

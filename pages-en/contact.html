@@ -17,73 +17,78 @@
 
   <div class="container">
 
-    <div class="mobile-menu">
+    <nav class="mobile-menu" aria-label="Mobile menu">
       <div class="mobile-menu-inner">
-        <header class="mobile-menu-header">
+        <div class="mobile-menu-header">
           <label for="mobile-menu-handler">
-            <img src="../assets/img/close.png">
+            <img src="../assets/img/close.png" alt="Close menu">
             <input id="mobile-menu-handler" type="checkbox">
           </label>
-        </header>
-        <main class="mobile-menu-content">
+        </div>
+        <div class="mobile-menu-content">
           <ul class="menu">
             <li><a href="../index-en.html">HOME</a></li>
             <li><a href="../pages-en/projects.html">PORTFOLIO</a></li>
             <li><a href="../pages-en/contact.html">CONTACT ME</a></li>
           </ul>
-        </main>
+        </div>
       </div>
-    </div>
+    </nav>
 
-    <div class="logo-and-nav">
+    <header class="logo-and-nav">
       <img src="../assets/img/up-down-black.png" class="up-down" alt="">
-      <nav class="nav">
+      <nav class="nav" aria-label="Main menu">
         <ul class="main-menu">
           <li><a href="../index-en.html">HOME</a></li>
           <li><a href="../pages-en/projects.html">PORTFOLIO</a></li>
           <li><a href="contact.html">CONTACT ME</a></li>
         </ul>
-        <label for="mobile-menu-handler" class="hamburger-menu-handle"><img src="../assets/img/hamburger-menu.png"
-            alt=""></label>
+        <label for="mobile-menu-handler" class="hamburger-menu-handle"><img src="../assets/img/hamburger-menu.png" alt="Open menu"></label>
       </nav>
-    </div>
+    </header>
 
-    <div class="contact">
+    <main>
 
-      <h1>Contact Us</h1>
-      <h5>I would love to discuss what we can build together and explore new opportunities.</h5>
-      <h5>As an Information Systems Engineer and Software Developer, I am open to contributing to projects that create value by combining my experience with modern technologies.</h5>
-      <h5>I enjoy researching, learning, and paying attention to details in my work.</h5>
-      <h5>For job opportunities, project collaborations, or sharing ideas, feel free to explore my online profiles below and contact me through LinkedIn or email.</h5>
-      <h1>CONTACT ME</h1>
+      <section class="contact">
 
-      <div class="email">
-        <h3 class="contact-title">E-Mail</h3>
-        <p class="contact-info">dursunserefkokturk@gmail.com</p>
-      </div>
-      <div class="linkedin">
-        <h3 class="linkedin-title">Linkedin</h3>
-        <a class="linkedin-profile" href="https://www.linkedin.com/in/dursunkokturk" target="_blank">Dursun Köktürk</a>
-      </div>
-      <div class="cv">
-        <a href="https://dursunkokturk.github.io/cv-en/Dursun-Kokturk-CV.pdf" target="_blank">CV Show</a>
-        </a>
-      </div>
-      <div class="cv">
-        <a href="/cv-tr/Dursun-Kokturk-CV.pdf" download="Dursun-Kokturk-CV.pdf" class="btn">
-        CV Download
-      </a>
-      </div>
-      </div>
-    </div>
+        <h1>Contact Us</h1>
+        <h5>I would love to discuss what we can build together and explore new opportunities.</h5>
+        <h5>As an Information Systems Engineer and Software Developer, I am open to contributing to projects that create value by combining my experience with modern technologies.</h5>
+        <h5>I enjoy researching, learning, and paying attention to details in my work.</h5>
+        <h5>For job opportunities, project collaborations, or sharing ideas, feel free to explore my online profiles below and contact me through LinkedIn or email.</h5>
+        <h1>CONTACT ME</h1>
 
-    <div class="footer item-4">
+        <div class="email">
+          <h3 class="contact-title">E-Mail</h3>
+          <p class="contact-info">dursunserefkokturk@gmail.com</p>
+        </div>
+        <div class="linkedin">
+          <h3 class="contact-title">Linkedin</h3>
+          <p class="contact-info"><a href="https://www.linkedin.com/in/dursunkokturk" target="_blank">Dursun Köktürk</a>
+          </p>
+        </div>
+        <div class="linkedin">
+          <h3 class="contact-title">CV</h3>
+          <p class="contact-info"><a href="https://dursunkokturk.github.io/cv-en/Dursun-Kokturk-CV.pdf"
+              target="_blank">CV'yi Görüntüle</a>
+          </p>
+          <p class="contact-info">
+            <a href="/cv-en/Dursun-Kokturk-CV.pdf" download="Dursun-Kokturk-CV.pdf" class="btn">
+              CV'yi İndir
+            </a>
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer item-4">
       <img src="../assets/img/up-down-white.png" class="up-down-white" alt="">
-      <div class="menus">
+      <nav class="menus" aria-label="Footer menu">
         <a href="../index-en.html">HOME</a>
         <a href="../pages-en/projects.html">PORTFOLIO</a>
         <a href="contact.html">CONTACT ME</a>
-      </div>
+      </nav>
       <div class="social">
         <a href="https://github.com/dursunkokturk" target="_blank">
           <img src="../assets/img/logo-github.png" alt="github">
@@ -92,7 +97,8 @@
           <img src="../assets/img/logo-linkedin.png" alt="linkedin">
         </a>
       </div>
-    </div>
+    </footer>
+
   </div>
 </body>
 
